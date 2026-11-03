@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **`install.sh` now sets up PATH correctly for fish.** With fish as the login
+  shell, the installer used to append a bash `export PATH=…` line to
+  `~/.bashrc`, which fish never reads. It now writes
+  `set -gx PATH "<dir>" $PATH` to `~/.config/fish/config.fish` (honouring
+  `$XDG_CONFIG_HOME`), creating it if needed, and shows the fish syntax when
+  asking you to add it by hand. Re-running the installer no longer adds the
+  line twice, and since the script is wrapped in a function, a download cut
+  off part-way through no longer runs half of it.
+
 ## [0.8.0] - 2026-10-13
 
 ### Added
