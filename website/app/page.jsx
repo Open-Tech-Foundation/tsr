@@ -167,6 +167,31 @@ const COMPARE_MARK = {
   d: { sym: "🔀", cls: "cmp-d", label: "delegated by design" },
 };
 
+// Example tasks.toml for the "One file, every task" section. Rendered as a
+// `language-toml` block and syntax-highlighted with @opentf/syntax-highlighter.
+const TASKS_TOML_EXAMPLE = `# tasks.toml
+[workspace]
+members = ["apps/*", "packages/*"]
+default = "dev"             # bare \`tsr\` runs it
+
+[tasks.dev]
+desc = "Start the web app"
+run = "vite"
+dir = "apps/web"
+
+[tasks.test]
+packages = ["apps/*"]        # auto-detect
+timeout = "10m"
+retries = 1
+
+[tasks.build]
+delegate = "turbo"           # → turbo run build
+
+[tasks.ci]
+deps = ["lint", "test", "build"]
+parallel = true
+`;
+
 // The marketing landing page. Static (no client state) — the live chrome (navbar,
 // theme toggle) comes from RootLayout. Internal links use <Link> for client-side
 // navigation; the docs section owns its own layout.
@@ -580,29 +605,7 @@ export default function Home() {
           </div>
 
           <div class="codeblock">
-            <pre>
-              <span class="cm"># tasks.toml</span>{"\n"}
-              <span class="k">[workspace]</span>{"\n"}
-              members = [<span class="s">"apps/*"</span>, <span class="s">"packages/*"</span>]{"\n"}
-              default = <span class="s">"dev"</span>             <span class="cm"># bare `tsr` runs it</span>{"\n"}
-              {"\n"}
-              <span class="k">[tasks.dev]</span>{"\n"}
-              desc = <span class="s">"Start the web app"</span>{"\n"}
-              run = <span class="s">"vite"</span>{"\n"}
-              dir = <span class="s">"apps/web"</span>{"\n"}
-              {"\n"}
-              <span class="k">[tasks.test]</span>{"\n"}
-              packages = [<span class="s">"apps/*"</span>]        <span class="cm"># auto-detect</span>{"\n"}
-              timeout = <span class="s">"10m"</span>{"\n"}
-              retries = <span class="t">1</span>{"\n"}
-              {"\n"}
-              <span class="k">[tasks.build]</span>{"\n"}
-              delegate = <span class="s">"turbo"</span>           <span class="cm"># → turbo run build</span>{"\n"}
-              {"\n"}
-              <span class="k">[tasks.ci]</span>{"\n"}
-              deps = [<span class="s">"lint"</span>, <span class="s">"test"</span>, <span class="s">"build"</span>]{"\n"}
-              parallel = <span class="t">true</span>
-            </pre>
+            <pre><code class="language-toml">{TASKS_TOML_EXAMPLE}</code></pre>
           </div>
         </div>
       </section>

@@ -10,7 +10,7 @@ export default defineDocsConfig({
   site: { url: "https://tsr.opentechf.org" },
   docs: {
     title: "tsr",
-    version: "v0.6.0",
+    version: "v0.8.0",
     // Content lives under app/docs (routes under /docs).
     dir: "docs",
     homeUrl: "/",

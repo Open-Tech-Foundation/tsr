@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **`@opentf/syntax-highlighter`.** The landing page's "One file, every task"
+  `tasks.toml` block is now a `language-toml` code block highlighted at runtime
+  with `@opentf/syntax-highlighter` `highlightAll()` (`mode: "html"`,
+  `sh-*` spans); added `@opentf/syntax-highlighter` 0.5.0.
+
 - **Repo tasks config.** Added `tasks.toml` at the repo root with tsr tasks to
   check the site: `tsr check-site` (alias targets `site-build`, `site-test`,
   `site-dev`, `site-preview`; `site-build`/`site-test` run `pnpm build` /
@@ -16,11 +21,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Site version badge** `docs.version` → `v0.8.0`. 
+
+- **Green theme everywhere.** Re-skinned `@opentf/afw-docs` (which namespaces
+  its tokens `--afw-*` and ships an orange accent) to the site green with
+  unlayered overrides: `--afw-accent`, `--afw-accent-text`, `--afw-accent-soft`,
+  `--afw-accent-contrast`, `--afw-selection`, `--afw-code-text`. 
+
 - **Shared Open Tech Foundation org-template footer.** Both marketing and docs
   render one footer (`SiteFooter`): OTF logo + © Open Tech Foundation · MIT,
   Organization policies ↗, Built with AFW, No trackers, no analytics. The root
   layout is a single-element root rendering `Navbar` + footer; docs render
   `DocsLayout frame={false}` (clears the AFW hydration-fragment warning).
+  "No trackers, no analytics." sits on the right; the built-with badge SVG is
+  inlined (no wrapper element) and CSS-colored.
 
 - **Website migrated to AFW and pnpm.** The `website/` docs site moved from the
   OTF Web framework (`@opentf/web`, `@opentf/web-docs`, `@opentf/web-cli`,

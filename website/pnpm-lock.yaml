@@ -172,6 +172,9 @@ importers:
       '@opentf/afw-docs':
         specifier: 0.40.0
         version: 0.40.0(@opentf/afw@0.41.0)
+      '@opentf/syntax-highlighter':
+        specifier: 0.5.0
+        version: 0.5.0
     devDependencies:
       '@opentf/afw-cli':
         specifier: 1.40.0
