@@ -192,6 +192,13 @@ deps = ["lint", "test", "build"]
 parallel = true
 `;
 
+// Landing-page SEO. `title.absolute` keeps the bespoke homepage title (not
+// wrapped by `titleTemplate`); `canonical: "/"` + inherited site defaults.
+export const metadata = {
+  title: { absolute: "tsr — a lightweight, polyglot task runner" },
+  canonical: "/",
+};
+
 // The marketing landing page. Static (no client state) — the live chrome (navbar,
 // theme toggle) comes from RootLayout. Internal links use <Link> for client-side
 // navigation; the docs section owns its own layout.

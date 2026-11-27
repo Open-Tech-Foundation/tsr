@@ -10,7 +10,8 @@
     "build": "esdev build",
     "preview": "esdev preview",
     "test": "esdev test --dom --setup=@opentf/afw-test/setup tests/ui",
-    "a11y": "node tools/a11y.mjs"
+    "a11y": "node tools/a11y.mjs",
+    "seo": "node tools/seo.mjs"
   },
   "dependencies": {
     "@opentf/afw": "0.41.0",

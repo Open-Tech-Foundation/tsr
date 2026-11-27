@@ -9,6 +9,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **SEO audit + metadata.** `pnpm seo` (`website/tools/seo.mjs`): serves `dist`,
+  headless Chromium, checks every page for `<title>`, meta `description`
+  (length), `<link rel="canonical">` (absolute), `<html lang>`, `viewport`,
+  `robots`, `og:title`/`og:description`, `twitter:card`, one `<h1>`, `<img alt>`,
+  JSON-LD, plus `sitemap.xml`/`robots.txt`. And wired AFW `metadata`
+  (`/docs/routing/metadata`): `app/layout.jsx` `metadata` (`titleTemplate`
+  `%s — tsr`, `description`, `openGraph`, `twitter`, `links`, `jsonLd`;
+  `@opentf/afw-docs` strips hardcoded `name="description"`, so it moved to
+  `metadata`; removed from `index.html`); `app/page.jsx` `metadata`
+  (`title.absolute`, `canonical: "/"`); canonical/OG via `site.url`. Lighthouse
+  **SEO score 1.0**. Shortened long meta descriptions (`/`, `/docs/guides`,
+  `/docs/security`).
+
 - **WCAG accessibility audit.** `pnpm a11y` (`website/tools/a11y.mjs`): builds
   then serves `dist`, drives headless Chromium + `axe-core`, checks **every
   prerendered page in BOTH light + dark modes** against **WCAG 2.0/2.1/2.2 A +
