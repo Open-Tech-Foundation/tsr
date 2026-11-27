@@ -9,6 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Cloudflare-ready `scripts/build-site.sh`.** Mirrors upstream `@opentf/afw`
+  `scripts/build-site.sh`: installs ES-Runtime **esdev** (`esdev` is NOT an npm
+  package; npm `esdev@0.1.x` is unrelated) via ES-Runtime's `install.sh`, pinned
+  `ESDEV_VERSION` (default `0.30.0`, `--only=esdev`; source
+  `raw.githubusercontent.com/Open-Tech-Foundation/ES-Runtime/main/install.sh`),
+  `PATH` via `ES_RUNTIME_INSTALL`/`ESRUN_INSTALL` (`$HOME/.es-runtime/bin`),
+  `pnpm --dir website install --frozen-lockfile`, `esdev build`. Cloudflare
+  Workers build command: `bash scripts/build-site.sh`.
+
 - **Cloudflare deploy.** `pnpm cf-deploy` (`pnpm build && wrangler deploy`) for the
   `@opentf/afw-docs` static site; added `wrangler` devDependency; `wrangler.jsonc`
   (Cloudflare Workers static-assets, `dist/`); pnpm `allowBuilds` (`wrangler`,
