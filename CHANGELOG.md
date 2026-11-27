@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- **Cloudflare-ready `scripts/build-site.sh`.** Mirrors upstream `@opentf/afw`
+- **Cloudflare-ready `scripts/build-site.sh`.** `website/pnpm-workspace.yaml` `packages: ["."]`. Mirrors upstream `@opentf/afw`
   `scripts/build-site.sh`: installs ES-Runtime **esdev** (`esdev` is NOT an npm
   package; npm `esdev@0.1.x` is unrelated) via ES-Runtime's `install.sh`, pinned
   `ESDEV_VERSION` (default `0.30.0`, `--only=esdev`; source
