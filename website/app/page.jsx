@@ -611,7 +611,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div class="codeblock">
+          <div class="codeblock" data-theme="dark">
             <pre><code class="language-toml">{TASKS_TOML_EXAMPLE}</code></pre>
           </div>
         </div>
