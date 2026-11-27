@@ -374,7 +374,7 @@ h1.title .grad {
 }
 .btn-primary {
   background: var(--accent);
-  color: #04140d;
+  color: #ffffff;
   box-shadow: 0 4px 16px var(--accent-glow);
 }
 .btn-primary:hover {
