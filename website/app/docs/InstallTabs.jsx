@@ -1,4 +1,4 @@
-import { Tabs, CodeBlock } from "@opentf/web-docs";
+import { Tabs, CodeBlock } from "@opentf/afw-docs";
 
 export default function InstallTabs() {
   const installTabs = [

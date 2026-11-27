@@ -1,5 +1,5 @@
 node_modules
 dist
-.otfw
+.esdev-build-*
 .dev
 *.log

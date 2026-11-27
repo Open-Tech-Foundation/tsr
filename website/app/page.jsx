@@ -1,4 +1,4 @@
-import { Link } from "@opentf/web";
+import { Link } from "@opentf/afw";
 
 function ArrowRightIcon({ stroke = "currentColor", style, className }) {
   return (
@@ -8,9 +8,9 @@ function ArrowRightIcon({ stroke = "currentColor", style, className }) {
       viewBox="0 0 24 24"
       fill="none"
       stroke={stroke}
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
       aria-hidden="true"
       style={style}
       className={className}

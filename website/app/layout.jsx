@@ -1,7 +1,6 @@
-import "@opentf/web-docs";
-import { router } from "@opentf/web";
-import { Navbar } from "@opentf/web-docs";
-import config from "../otfw.config.js";
+import { router } from "@opentf/afw";
+import { Navbar } from "@opentf/afw-docs";
+import config from "../afw.config.js";
 import SiteFooter from "../components/SiteFooter.jsx";
 
 export default function RootLayout({ children }) {

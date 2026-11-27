@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Website migrated to AFW and pnpm.** The `website/` docs site moved from the
+  OTF Web framework (`@opentf/web`, `@opentf/web-docs`, `@opentf/web-cli`,
+  `otfw`) to [AFW](https://afw.opentechf.org) (`@opentf/afw`, `@opentf/afw-docs`)
+  on the esdev + ES-Runtime toolchain, and its package manager from Bun to pnpm
+  (`bun.lock` → `pnpm-lock.yaml`, `packageManager`). `otfw.config.js` →
+  `afw.config.js`, `app/docs/_meta.json` → `app/docs/_meta.js`, `@opentf/web` →
+  `@opentf/afw`, `@opentf/web-docs` → `@opentf/afw-docs`, and the docs search
+  provider `pagefind` → `afw`. The vendored OTF Web docs theme was removed in
+  favor of `@opentf/afw-docs/theme`; new `esdev.json`, `ssg.js`, `entry.js`,
+  `app/_config.js`. Commands are `pnpm dev` / `pnpm build` / `pnpm preview`
+  (`esdev start` / `esdev build` / `esdev preview`). Added component and page
+  smoke tests under `website/tests/` (`pnpm test`, `@opentf/afw-test`).
+
 ### Fixed
 
 - **`install.sh` now sets up PATH correctly for fish.** With fish as the login

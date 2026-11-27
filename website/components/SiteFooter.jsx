@@ -2,7 +2,7 @@ import BuiltWithBadge from "./BuiltWithBadge.jsx";
 
 const OTF_ORG = "https://opentechf.org";
 
-// Site footer: org link (logo + name) on the left, OTF Web badge on the right.
+// Site footer: org link (logo + name) on the left, AFW badge on the right.
 export default function SiteFooter() {
   return (
     <footer class="otfw-footer">

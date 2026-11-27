@@ -3,18 +3,22 @@
   "private": true,
   "version": "0.2.0",
   "type": "module",
-  "description": "The tsr website + documentation, built with the OTF Web framework.",
+  "description": "The tsr website + documentation, built with the AFW framework (esdev).",
+  "packageManager": "pnpm@12.5.1",
   "scripts": {
-    "dev": "otfw dev",
-    "build": "otfw build --ssg",
-    "build:spa": "otfw build",
-    "serve": "otfw serve"
+    "dev": "esdev start",
+    "build": "esdev build",
+    "preview": "esdev preview",
+    "test": "esdev test --dom --setup=@opentf/afw-test/setup tests/ui"
   },
   "dependencies": {
-    "@opentf/web": "0.24.0",
-    "@opentf/web-docs": "0.21.0"
+    "@opentf/afw": "0.41.0",
+    "@opentf/afw-docs": "0.40.0"
   },
   "devDependencies": {
-    "@opentf/web-cli": "1.22.0"
+    "@opentf/afw-cli": "1.40.0",
+    "@opentf/afw-test": "1.37.0",
+    "@opentf/esdev-plugin-afw": "0.12.0",
+    "@opentf/esrun-types": "0.25.0"
   }
 }

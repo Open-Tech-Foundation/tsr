@@ -1,9 +1,9 @@
 /* tsr website — OTF-flavored, terminal-inspired design system. */
 
-/* Docs theme (@opentf/web-docs) — styles the /docs section. Served from public/
-   (the otfw CSS pipeline doesn't resolve bare/node_modules @imports), so the
-   theme is vendored at public/vendor/web-docs/theme.css. */
-@import url("/vendor/web-docs/theme.css");
+/* Docs theme (@opentf/afw-docs) — styles the /docs section. AFW resolves the
+   bare package @import; the theme ships in a cascade layer, so everything
+   below (unlayered) overrides it. */
+@import "@opentf/afw-docs/theme";
 
 /* The whole site (landing + docs) is theme-aware and driven by the shared navbar's
    theme toggle (which sets data-theme on <html>; see the no-flash script in
@@ -152,7 +152,7 @@ a {
   color: #71717a;
 }
 
-/* Footer "Built with OTF Web" badge */
+/* Footer "Built with AFW" badge */
 .otfw-footer-badge {
   display: inline-flex;
   align-items: center;
@@ -199,12 +199,7 @@ a {
   font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: -0.02em;
-}
-.otfw-footer-badge-brand-otf {
-  color: #000000;
-}
-.otfw-footer-badge-brand-web {
-  color: rgb(255, 133, 27);
+  color: var(--accent);
 }
 
 /* --- hero --- */
