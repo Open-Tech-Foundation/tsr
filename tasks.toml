@@ -1,0 +1,31 @@
+# tsr tasks for this repository (workspace root).
+#
+# The `website/` docs site is a separate pnpm + AFW project; these tasks run
+# its checks from the repo root. See https://tsr.opentechf.org/docs.
+#
+#   tsr check-site   build the site and run its tests
+#   tsr --list       list all tasks
+
+[tasks.site-dev]
+desc = "Start the website dev server"
+dir = "website"
+run = "pnpm dev"
+
+[tasks.site-build]
+desc = "Static-build the website to website/dist (prerender + search index)"
+dir = "website"
+run = "pnpm build"
+
+[tasks.site-test]
+desc = "Run the website component/page tests"
+dir = "website"
+run = "pnpm test"
+
+[tasks.site-preview]
+desc = "Preview the production website build"
+dir = "website"
+run = "pnpm preview"
+
+[tasks.check-site]
+desc = "Check the site: build + test"
+deps = ["site-build", "site-test"]
