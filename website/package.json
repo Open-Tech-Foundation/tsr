@@ -12,7 +12,7 @@
     "test": "esdev test --dom --setup=@opentf/afw-test/setup tests/ui",
     "a11y": "node tools/a11y.mjs",
     "seo": "node tools/seo.mjs",
-    "deploy": "pnpm build && wrangler deploy"
+    "cf-deploy": "pnpm build && wrangler deploy"
   },
   "dependencies": {
     "@opentf/afw": "0.41.0",
