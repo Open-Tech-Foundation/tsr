@@ -9,7 +9,8 @@
     "dev": "esdev start",
     "build": "esdev build",
     "preview": "esdev preview",
-    "test": "esdev test --dom --setup=@opentf/afw-test/setup tests/ui"
+    "test": "esdev test --dom --setup=@opentf/afw-test/setup tests/ui",
+    "a11y": "node tools/a11y.mjs"
   },
   "dependencies": {
     "@opentf/afw": "0.41.0",
@@ -17,9 +18,12 @@
     "@opentf/syntax-highlighter": "0.5.0"
   },
   "devDependencies": {
+    "@axe-core/cli": "^4.14.1",
     "@opentf/afw-cli": "1.40.0",
     "@opentf/afw-test": "1.37.0",
     "@opentf/esdev-plugin-afw": "0.12.0",
-    "@opentf/esrun-types": "0.25.0"
+    "@opentf/esrun-types": "0.25.0",
+    "axe-core": "^4.14.1",
+    "puppeteer-core": "^25.19.0"
   }
 }

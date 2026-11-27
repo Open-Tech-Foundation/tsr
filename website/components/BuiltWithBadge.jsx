@@ -10,7 +10,6 @@ export default function BuiltWithBadge() {
       target="_blank"
       rel="noreferrer"
       class="otfw-footer-badge"
-      aria-label="Built with AFW"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -37,7 +36,7 @@ export default function BuiltWithBadge() {
         />
       </svg>
       <span class="otfw-footer-badge-copy">
-        <span class="otfw-footer-badge-muted">Built with</span>
+        <span class="otfw-footer-badge-muted">Built with</span>{" "}
         <span class="otfw-footer-badge-brand">AFW</span>
       </span>
     </a>

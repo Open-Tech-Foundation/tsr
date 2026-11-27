@@ -33,8 +33,8 @@
   --line-soft: #eef1ef;
   --text: #0e1613;
   --text-dim: #45524d;
-  --text-faint: #889490;
-  --accent: #12945f; /* darkened for contrast on light */
+  --text-faint: #5a636a;
+  --accent: #0c7a4c; /* darkened for WCAG AA on light */
   --accent-soft: #0c7a4c;
   --accent-glow: rgba(18, 148, 95, 0.12);
   color-scheme: light;
@@ -73,6 +73,8 @@
 .codeblock {
   --bg-elev: #0c0f0e;
   --line: #222a26;
+  --accent-soft: #7ee2b8;
+  --accent: #3ecf8e;
 }
 
 * {
@@ -162,7 +164,7 @@ a {
   flex-shrink: 0;
 }
 .otfw-footer-license {
-  color: #71717a;
+  color: #9aa0a6;
 }
 .otfw-footer-policies {
   color: #a1a1aa;
@@ -183,7 +185,7 @@ a {
   padding: 16px 24px 0;
   border-top: 1px solid #27272a;
   font-size: 12px;
-  color: #71717a;
+  color: #9aa0a6;
   text-align: right;
 }
 
@@ -571,6 +573,7 @@ h1.title .grad {
   padding: 0;
 }
 .eco-card .eco-marker {
+  color: var(--text-dim);
   justify-self: end;
   font-size: 11.5px;
   color: var(--text-faint);

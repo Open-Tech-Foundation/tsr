@@ -9,6 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **WCAG accessibility audit.** `pnpm a11y` (`website/tools/a11y.mjs`): builds
+  then serves `dist`, drives headless Chromium + `axe-core`, checks **every
+  prerendered page in BOTH light + dark modes** against **WCAG 2.0/2.1/2.2 A +
+  AA** (`wcag2a,wcag2aa,wcag21a,wcag21aa,wcag22aa`; `--level a`, `--tags`,
+  `--dir`, `--chrome`), exits non-zero on any violation. Fixed
+  `label-content-name-mismatch` on the built-with badge, WCAG-AA contrast on
+  `--accent` (light `#12945f`→`#0c7a4c`), `--text-faint`, `.eco-marker`,
+  `.otfw-footer-*`, `.term-window .ok`/`.term-window`, `.cmp-self`.
+
 - **`@opentf/syntax-highlighter`.** The landing page's "One file, every task"
   `tasks.toml` block is now a `language-toml` code block highlighted with
   `@opentf/syntax-highlighter` `highlightAll()` (`mode: "html"`, `sh-*` spans)
