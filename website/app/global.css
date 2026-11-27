@@ -220,7 +220,7 @@ a {
   flex-shrink: 0;
   width: 22px;
   height: 22px;
-  color: var(--accent);
+  color: #000000;
 }
 .otfw-footer-badge-mark .mark-bg {
   fill: var(--accent-soft);

@@ -46,6 +46,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Footer built-with badge icon** → black (`.otfw-footer-badge-mark { color: #000 }`, `currentColor` stroke). 
+
 - **Site version badge** `docs.version` → `v0.8.0`. 
 
 - **Green theme everywhere.** Re-skinned `@opentf/afw-docs` (which namespaces
