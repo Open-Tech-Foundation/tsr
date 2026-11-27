@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Repo tasks config.** Added `tasks.toml` at the repo root with tsr tasks to
   check the site: `tsr check-site` (alias targets `site-build`, `site-test`,
   `site-dev`, `site-preview`; `site-build`/`site-test` run `pnpm build` /
-  `pnpm test` in `website/`).
+  `pnpm test` in `website/`; `site-dev` runs `esdev start` in `website/`).
 
 ### Changed
 

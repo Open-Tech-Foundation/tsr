@@ -9,7 +9,7 @@
 [tasks.site-dev]
 desc = "Start the website dev server"
 dir = "website"
-run = "pnpm dev"
+run = "esdev start"
 
 [tasks.site-build]
 desc = "Static-build the website to website/dist (prerender + search index)"
