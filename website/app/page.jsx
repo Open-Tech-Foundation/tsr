@@ -218,7 +218,7 @@ export default function Home() {
             </p>
             <div class="cta-row">
               <Link class="btn btn-primary" href="/docs">
-                Get started <ArrowRightIcon stroke="#ffffff" />
+                Get started <ArrowRightIcon stroke="currentColor" />
               </Link>
             </div>
           </div>
