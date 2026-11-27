@@ -21,8 +21,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **`@opentf/syntax-highlighter`.** The landing page's "One file, every task"
   `tasks.toml` block is now a `language-toml` code block highlighted with
   `@opentf/syntax-highlighter` `highlightAll()` (`mode: "html"`, `sh-*` spans)
-  per its docs; loaded `@opentf/syntax-highlighter/themes/default.css` and added
-  `@opentf/syntax-highlighter` 0.5.0.
+  per its docs; loaded `@opentf/syntax-highlighter/themes/github-dark.css` (our `.codeblock` is
+  always dark; `default.css` follows `prefers-color-scheme`) and added
+  `@opentf/syntax-highlighter` 0.5.0. `await mountApp(...)` before
+  `highlightAll()` since `mountApp` returns a `Promise`.
 
 - **Repo tasks config.** Added `tasks.toml` at the repo root with tsr tasks to
   check the site: `tsr check-site` (alias targets `site-build`, `site-test`,

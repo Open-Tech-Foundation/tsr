@@ -4,7 +4,7 @@
    bare package @import; the theme ships in a cascade layer, so everything
    below (unlayered) overrides it. */
 @import "@opentf/afw-docs/theme";
-@import "@opentf/syntax-highlighter/themes/default.css";
+@import "@opentf/syntax-highlighter/themes/github-dark.css";
 
 /* The whole site (landing + docs) is theme-aware and driven by the shared navbar's
    theme toggle (which sets data-theme on <html>; see the no-flash script in
