@@ -1,19 +1,12 @@
-import { router } from "@opentf/afw";
 import { Navbar } from "@opentf/afw-docs";
 import config from "../afw.config.js";
 import SiteFooter from "../components/SiteFooter.jsx";
 
+// Single-element root: shared navbar + org-template footer on every page. The
+// docs section renders `DocsLayout frame={false}` inside, so it doesn't render
+// a second navbar/footer. (No conditional root → hydration can adopt it.)
 export default function RootLayout({ children }) {
-  // /docs supplies its own full chrome via DocsLayout (its own navbar, sidebar,
-  // TOC), so we omit the marketing shell there to avoid a double navbar.
-  // Everything else gets the shared navbar + footer. The check lives inside the
-  // returned JSX (not an early return) so client-side navigation reactively
-  // swaps chrome.
-  const isBare = $derived(router.pathname.startsWith("/docs"));
-
-  return isBare ? (
-    <>{children}</>
-  ) : (
+  return (
     <div class="app">
       <Navbar config={config.docs} />
 

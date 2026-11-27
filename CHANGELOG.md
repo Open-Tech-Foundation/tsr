@@ -16,6 +16,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Shared Open Tech Foundation org-template footer.** Both marketing and docs
+  render one footer (`SiteFooter`): OTF logo + © Open Tech Foundation · MIT,
+  Organization policies ↗, Built with AFW, No trackers, no analytics. The root
+  layout is a single-element root rendering `Navbar` + footer; docs render
+  `DocsLayout frame={false}` (clears the AFW hydration-fragment warning).
+
 - **Website migrated to AFW and pnpm.** The `website/` docs site moved from the
   OTF Web framework (`@opentf/web`, `@opentf/web-docs`, `@opentf/web-cli`,
   `otfw`) to [AFW](https://afw.opentechf.org) (`@opentf/afw`, `@opentf/afw-docs`)

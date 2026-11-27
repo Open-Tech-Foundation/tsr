@@ -1,8 +1,9 @@
 import BuiltWithBadge from "./BuiltWithBadge.jsx";
 
 const OTF_ORG = "https://opentechf.org";
+const OTF_POLICIES = "https://opentechf.org/policies";
 
-// Site footer: org link (logo + name) on the left, AFW badge on the right.
+// Open Tech Foundation org-template footer, shared by marketing + docs.
 export default function SiteFooter() {
   return (
     <footer class="otfw-footer">
@@ -23,10 +24,20 @@ export default function SiteFooter() {
             />
             <span>© Open Tech Foundation</span>
           </a>
-          <span class="otfw-footer-license">— MIT</span>
+          <span class="otfw-footer-license">· MIT</span>
         </div>
+        <a
+          href={OTF_POLICIES}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open organization policies in a new tab"
+          class="otfw-footer-policies"
+        >
+          Organization policies ↗
+        </a>
         <BuiltWithBadge />
       </div>
+      <div class="otfw-footer-bottomline">No trackers, no analytics.</div>
     </footer>
   );
 }
