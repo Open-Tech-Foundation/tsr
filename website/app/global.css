@@ -576,7 +576,6 @@ h1.title .grad {
   color: var(--text-dim);
   justify-self: end;
   font-size: 11.5px;
-  color: var(--text-faint);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -688,7 +687,7 @@ h1.title .grad {
   background: var(--accent-glow);
 }
 .compare thead th.cmp-self {
-  color: var(--accent);
+  color: #0a6b43; /* WCAG AA on the light-green .cmp-self cell (light + dark) */
   font-weight: 700;
 }
 .cmp-y {

@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `--dir`, `--chrome`), exits non-zero on any violation. Fixed
   `label-content-name-mismatch` on the built-with badge, WCAG-AA contrast on
   `--accent` (light `#12945f`→`#0c7a4c`), `--text-faint`, `.eco-marker`,
-  `.otfw-footer-*`, `.term-window .ok`/`.term-window`, `.cmp-self`.
+  `.otfw-footer-*`, `.term-window .ok`/`.term-window`, `.cmp-self`, `.eco-marker`.
 
 - **`@opentf/syntax-highlighter`.** The landing page's "One file, every task"
   `tasks.toml` block is now a `language-toml` code block highlighted with
