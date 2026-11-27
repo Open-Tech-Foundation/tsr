@@ -92,6 +92,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- **Landing-page syntax highlighting survives SPA navigation.** The
+  `tasks.toml` block is now highlighted from the landing page's `onMount`
+  lifecycle (`website/app/page.jsx`) instead of a one-off `highlightAll()` in
+  `website/entry.js`, so navigating to `/docs` and back re-highlights it.
+  Scoping it to the landing block also stops every docs page from re-tokenizing
+  its already-highlighted code fences on a full load (and dropping the extra
+  `bash`/`toml`/`json` language chunks that came with it). Added a remount
+  regression test.
+
 - **`install.sh` now sets up PATH correctly for fish.** With fish as the login
   shell, the installer used to append a bash `export PATH=…` line to
   `~/.bashrc`, which fish never reads. It now writes

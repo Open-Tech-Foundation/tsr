@@ -1,4 +1,5 @@
-import { Link } from "@opentf/afw";
+import { Link, onMount } from "@opentf/afw";
+import { highlightAll } from "@opentf/syntax-highlighter";
 
 function ArrowRightIcon({ stroke = "currentColor", style, className }) {
   return (
@@ -203,6 +204,17 @@ export const metadata = {
 // theme toggle) comes from RootLayout. Internal links use <Link> for client-side
 // navigation; the docs section owns its own layout.
 export default function Home() {
+  const codeRef = $ref();
+
+  // Highlight the `tasks.toml` block on every mount. The landing page is rebuilt
+  // on client-side navigation, so a one-off `highlightAll` at startup would leave
+  // the block unhighlighted after navigating away and back. Scoping it to this
+  // block also avoids re-tokenizing the docs pages, which are highlighted at build
+  // time.
+  onMount(() => {
+    if (codeRef) highlightAll({ mode: "html", root: codeRef });
+  });
+
   return (
     <>
       {/* --- hero --- */}
@@ -611,7 +623,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div class="codeblock" data-theme="dark">
+          <div class="codeblock" data-theme="dark" ref={codeRef}>
             <pre><code class="language-toml">{TASKS_TOML_EXAMPLE}</code></pre>
           </div>
         </div>
