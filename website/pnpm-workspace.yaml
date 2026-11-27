@@ -1,2 +1,5 @@
 allowBuilds:
   chromedriver: true
+  esbuild: true
+  workerd: true
+  wrangler: true

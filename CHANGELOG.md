@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Cloudflare deploy.** `pnpm deploy` (`pnpm build && wrangler deploy`) for the
+  `@opentf/afw-docs` static site; added `wrangler` devDependency; `wrangler.jsonc`
+  (Cloudflare Workers static-assets, `dist/`); pnpm `allowBuilds` (`wrangler`,
+  `workerd`, `esbuild`, `chromedriver`).
+
 - **SEO audit + metadata.** `pnpm seo` (`website/tools/seo.mjs`): serves `dist`,
   headless Chromium, checks every page for `<title>`, meta `description`
   (length), `<link rel="canonical">` (absolute), `<html lang>`, `viewport`,
